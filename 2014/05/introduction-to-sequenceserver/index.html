@@ -1,0 +1,38 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=author content="Vivek Rai"><meta name=robots content="index,follow"><meta name=referrer content="no-referrer"><meta name=viewport content="width=device-width,initial-scale=1"><link rel="shortcut icon" href=https://raivivek.in/favicon.ico type=image/x-icon><link rel=canonical href=https://raivivek.in/2014/05/introduction-to-sequenceserver/><title>Introduction to Sequenceserver | Shorts</title><link rel=stylesheet href=https://raivivek.in/style.min.css><script>(function(){var e=null;try{e=localStorage.getItem("theme")}catch{}(e==="light"||e==="dark")&&document.documentElement.setAttribute("data-theme",e)})()</script><script src=//instant.page/3.0.0 type=module defer integrity=sha384-OeDn4XE77tdHo8pGtE1apMPmAipjoxUQ++eeJa6EtJCfHlvijigWiJpD7VDPWXV1></script></head><body><div class="site-shell is-article"><header class=site-header><div class=site-brand><a href=/ class=site-title>SHORTS</a>
+<span class=site-tagline>by Vivek Rai</span></div><nav class=site-nav aria-label=Primary><a href=/>home</a>
+<a href=/projects/>projects</a>
+<a href=/writing/ class=is-active>writing</a>
+<a href=/books/>books</a>
+<a href=/about/>about</a>
+<button type=button class=theme-toggle id=theme-toggle aria-label="Toggle color theme" title="Toggle light/dark mode"></button></nav></header><main><article><header><div class=post-eyebrow><a href=/writing/ class=back-link>← writing</a>
+<span class=post-eyebrow-meta><time class=post-date datetime=2014-05-26T00:00:00Z>May 26, 2014</time></span></div><h2>Introduction to Sequenceserver</h2><p class=subtitle>Easy BLASTing with bespoke interface</p></header><p>Contributing to open source is quite an exciting journey. I embarked
+upon this path recently with few contributions to <a href=http://www.sequenceserver.com/>SequenceServer - A
+BLAST tool</a>, a bioinformatics software
+built around BLAST+ that lets you setup a custom BLAST+ server to perform BLAST queries
+with your own database locally through a web interface.</p><p>For those who are not familiar with <strong>BLAST</strong> or Basic Local Search Alignment Tool
+<span><label for=sidenote-0 class="margin-toggle sidenote-number"></label><input type=checkbox id=sidenote-0 class=margin-toggle>
+<span class=sidenote><a href=https://blastalgorithm.com>Altschul et al. (1990)</a></span>
+</span>, it is an algorithm which allows
+quick comparison of biological sequence information which are long strings
+consisting of amino acids (in case of proteins) or nucleotides (in case of
+nucleic acids). It is routinely used by biologists all over the world to
+study new organisms, discover genes, and find similarity between
+proteins among many applications. One can see a working instance of the tool
+at <a href=http://antgenomes.org/blast>Ant Genomes</a>, maintained by <a href=http://www.sbcs.qmul.ac.uk/staff/yannickwurm.html>Yannick
+Wurm</a>. Dr. Wurm is a
+professor at the Queen Mary University of London and spearheads the project.</p><p>The program has already completed its major part of development and a
+stable version is already available for use. However, there are many pending
+<a href=https://github.com/yannickwurm/sequenceserver/issues>issues</a> and
+feature requests that could vastly improve the user experience and overall functionality of the tool.
+Seeing this, I got in touch with the maintainers on GitHub and submitted
+three pull requests fixing a few bugs and implementing a new feature.</p><p>While it was not a difficult task, I felt quite motivated with this small experience
+of working with the community, engaging with the developers, and obviously
+working with Git. Also, because SequenceServer is implemented in Ruby, this
+little exercise gave me an interesting opportunity to brush up my knowledge
+of Ruby and understanding the code. Ruby is a concise and appealing language
+which is not very tough to understand once you are in with the flow.</p><p>Anyway, I plan to continue my contribution to SequenceServer for quite some
+time and also encourage you to take a look if you are even just a little bit
+of biology enthusiast. I will talk more about BLAST algorithm in my next
+post.</p></article></main><footer class=site-footer><span>© 2026 Vivek Rai</span><div class=site-footer-links><a href=https://github.com/raivivek>GitHub</a>
+<a href="https://scholar.google.com/citations?user=CA-4D58AAAAJ&amp;hl=en&amp;authuser=1">Scholar</a>
+<a href=https://raivivek.in/index.xml>RSS</a></div></footer></div><script>(function(){var t,n,o,i,e=document.getElementById("theme-toggle");if(!e)return;t=document.documentElement,n=window.matchMedia("(prefers-color-scheme: dark)");function s(){return t.getAttribute("data-theme")||(n.matches?"dark":"light")}o='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>',i='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';function a(){var t=s();e.innerHTML=t==="dark"?o:i,e.setAttribute("aria-label",t==="dark"?"Switch to light mode":"Switch to dark mode"),e.setAttribute("title",t==="dark"?"Switch to light mode":"Switch to dark mode")}e.addEventListener("click",function(){var e=s()==="dark"?"light":"dark";t.setAttribute("data-theme",e);try{localStorage.setItem("theme",e)}catch{}a()}),a()})()</script></body></html>
